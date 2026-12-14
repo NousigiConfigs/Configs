@@ -1,0 +1,1192 @@
+getgenv().Config = {
+	["Inventory"] = {
+		["Keep Best Charms"] = 3,
+		["Auto Delete Portals"] = false,
+		["Delete Up to Tier"] = 7,
+		["Auto Sell Charms"] = true
+	},
+	["Misc"] = {
+		["Redeem Code"] = true,
+		["Max Camera Zoom"] = 20
+	},
+	["Summoner"] = {
+		["Special Unit"] = {
+			["Idol"] = false
+		},
+		["Delete Rarity"] = {
+			["Legendary Skin"] = true,
+			["Rare Skin"] = true,
+			["Rare"] = true,
+			["Epic Skin"] = true,
+			["Legendary"] = true,
+			["Shiny Epic"] = true,
+			["Epic"] = true,
+			["Shiny Rare"] = true,
+			["Shiny Legendary"] = true
+		}
+	},
+	["Modified"] = {
+		["Modded Placement"] = true
+	},
+	["Dungeon Run Joiner"] = {
+		["Type Prioritize"] = {
+			["Hoard"] = 5,
+			["Shop"] = 4,
+			["Shrine"] = 3
+		},
+		["Stop at Hearts"] = 1,
+		["Buy Item"] = {
+			["Elf Bow"] = true,
+			["Scimitar"] = true,
+			["Sword"] = true,
+			["Fishhook"] = true,
+			["Ninja Belt"] = true,
+			["Dagger"] = true,
+			["Golden Fishhook"] = true,
+			["Golden Mushroom"] = true,
+			["Bow"] = true,
+			["Philosopher's Stone"] = true,
+			["Treasure Chest"] = true,
+			["Nimble Cloak"] = true,
+			["Shimmering Moon Fragment"] = true,
+			["Speedy Boots"] = true,
+			["Sylvanthorn"] = true,
+			["Stormbringer"] = true,
+			["Magic Tome"] = true,
+			["Ice Dagger"] = true,
+			["Archmage's Hat"] = true,
+			["Genie Lamp"] = true,
+			["Reaper Scythe"] = true,
+			["Longbow"] = true,
+			["Mask of Riches"] = true,
+			["Golden Branch"] = true,
+			["Mage Coat"] = true,
+			["Glacial Axe"] = true
+		},
+		["Ignore Map"] = {
+			["Shibuya District"] = true,
+			["Assassin Park"] = true,
+			["Sky Island"] = true
+		},
+		["Accept Shrine Blessing"] = {
+			["Fishhook"] = true,
+			["Golden Fishhook"] = true,
+			["Shimmering Moon Fragment"] = true,
+			["Philosopher's Stone"] = true
+		},
+		["Buy Prioritize"] = {
+			["Solar Cleaver"] = 29,
+			["Elf Bow"] = 14,
+			["Ninja Belt"] = 11,
+			["Nimble Cloak"] = 3,
+			["Sword"] = 13,
+			["Mage Coat"] = 10,
+			["Golden Branch"] = 7,
+			["Fishhook"] = 6,
+			["Axe"] = 5,
+			["Magic Tome"] = 19,
+			["Dagger"] = 2,
+			["Glacial Axe"] = 15,
+			["Sylvanthorn"] = 31,
+			["Bow"] = 1,
+			["Philosopher's Stone"] = 100,
+			["Treasure Chest"] = 4,
+			["Golden Mushroom"] = 17,
+			["Shimmering Moon Fragment"] = 28,
+			["Speedy Boots"] = 21,
+			["Headsplitter"] = 18,
+			["Stormbringer"] = 30,
+			["Scimitar"] = 20,
+			["Ice Dagger"] = 8,
+			["Archmage's Hat"] = 22,
+			["Aureus Maul"] = 23,
+			["Reaper Scythe"] = 12,
+			["Longbow"] = 9,
+			["Mask of Riches"] = 26,
+			["Genie Lamp"] = 25,
+			["Golden Fishhook"] = 16,
+			["Celestial Blade"] = 24
+		},
+		["Auto Start"] = true,
+		["Auto Accept Shrine"] = true
+	},
+	["Summer Hunt Joiner"] = {
+		["Matchmaking"] = true,
+		["Auto Equip Best Charm"] = true
+	},
+	["Stadium Joiner"] = {
+		["Heal Below"] = 100,
+		["Challenges"] = true,
+		["Auto Join"] = true,
+		["Fight First"] = true
+	},
+	["Performance"] = {
+		["Delete Map"] = true,
+		["Boost FPS"] = true
+	},
+	["Game Finished"] = {
+		["Stage Type"] = {
+			["Auto Return Lobby"] = {
+				["Misty Village (Night Stage)"] = false,
+				["Story"] = false,
+				["Portal"] = false,
+				["Misty Village (Blood Moon Stage)"] = false,
+				["Legend"] = false,
+				["Infinity Mansion"] = false,
+				["Infinite"] = false,
+				["Misty Village (Day Stage)"] = false,
+				["Raid"] = false,
+				["Dungeon Run"] = false
+			},
+			["Auto Replay"] = {
+				["Event"] = false,
+				["Event Tower"] = false
+			},
+			["Auto Next"] = {
+				["Misty Village (Night Stage)"] = false,
+				["Story"] = false,
+				["Misty Village (Blood Moon Stage)"] = false,
+				["Legend"] = false,
+				["Infinity Mansion"] = false,
+				["Daily Challenge"] = false,
+				["Challenge"] = false,
+				["Infinite"] = false,
+				["Misty Village (Day Stage)"] = false,
+				["Assassin Contract"] = false,
+				["Raid"] = false,
+				["Event"] = false,
+				["Artifact"] = false
+			},
+			["Auto Find Match"] = {
+				["Artifact"] = false,
+				["Story"] = false,
+				["Portal"] = false,
+				["Challenge"] = false,
+				["Assassin Contract"] = false,
+				["Raid"] = false,
+				["Daily Challenge"] = false,
+				["Dungeon Run"] = false
+			}
+		},
+		["Auto Find Match"] = true,
+		["Auto Next"] = true
+	},
+	["Heaven's Stadium"] = {
+		["Auto Place Defenses"] = false,
+		["Use Fortune Teacups"] = {
+			["Survival"] = true,
+			["Fight"] = true
+		},
+		["Hordes Turned On"] = true,
+		["Use Candy Buckets"] = {
+			["Survival"] = true,
+			["Fight"] = true
+		},
+		["Defenses to Place"] = {
+			["Air Cannon"] = true,
+			["Gummy Ball"] = true,
+			["Pumpkin Mine"] = true,
+			["Crusader Decoy"] = true,
+			["Sniper Tower"] = true
+		},
+		["Move at Zombies"] = 8,
+		["Auto Place Walls"] = true,
+		["Auto Send Hordes"] = true,
+		["Auto Equip Best Charms"] = true
+	},
+	["Portal Joiner"] = {
+		["Lowest Tier First"] = true,
+		["Portal"] = {
+			["Sky Portal"] = true
+		},
+		["Min Tier"] = 10
+	},
+	["Webhook"] = {
+		["URL"] = "",
+		["Mention Only Max Tier Charms"] = true,
+		["Dungeon Chest Opened"] = true,
+		["Mention Only Max Tier Portals"] = true,
+		["Unit Summoned"] = true,
+		["Game Finished"] = true,
+		["Mention Only Shiny Units"] = true,
+		["Mention Only Shiny Summons"] = true,
+		["Sent with Unit Stat"] = true,
+		["Show Session Data"] = true
+	},
+	["Auto Join Setting"] = {
+		["Joiner Priority"] = {
+			["Summer Hunt Joiner"] = 9,
+			["Challenge Joiner"] = 8,
+			["Portal Joiner"] = 6,
+			["Dungeon Run Joiner"] = 10,
+			["Dungeon Joiner"] = 5,
+			["Assassin Contract Joiner"] = 7
+		},
+		["Team Equipper"] = {
+			["Enable"] = false,
+			["Auto Join Team"] = {
+				["Summer Hunt Joiner"] = 1,
+				["Daily Challenge Joiner"] = 4,
+				["Portal Joiner"] = 5,
+				["Stadium Joiner"] = 6,
+				["Dungeon Run Joiner"] = 4,
+				["Misty Village Joiner"] = 3,
+				["Misty Tower Joiner"] = 3
+			}
+		},
+		["Joiner Cooldown"] = 1
+	},
+	["Shop"] = {
+		["Gold Shop"] = {
+			["Item"] = {
+				["Ramen Bowl"] = true,
+				["Coin Bag"] = true,
+				["Mystic Flower"] = true,
+				["Magic Stone"] = true,
+				["Jewel Pendant"] = true,
+				["Spirit Candy"] = true,
+				["Odd Shard"] = true,
+				["Spirit Bean"] = true,
+				["Spirit Rod"] = true,
+				["Curse Talisman II"] = true,
+				["Alien Core"] = true,
+				["Sovereign's Potion"] = true,
+				["Cooked Fish"] = true,
+				["Mysterious Fluid"] = true,
+				["Curse Talisman"] = true,
+				["Magical Artifact"] = true,
+				["Fruit"] = true,
+				["Fiend Coffee"] = true,
+				["Pirate Grapes"] = true
+			}
+		},
+		["Gambler's Shop"] = {
+			["Enable"] = true,
+			["Item"] = {
+				["Dungeon Run Key"] = true
+			}
+		},
+		["Event Merchant"] = {
+			["Enable"] = true,
+			["Item"] = {
+				["Star Remnant (Limited)"] = true,
+				["Dungeon Run Key"] = true
+			}
+		}
+	},
+	["Misty Village Joiner"] = {
+		["Matchmaking Stage"] = {
+			["Blood Moon Stage"] = true,
+			["Night Stage"] = true
+		},
+		["Stage"] = {
+			["Blood Moon Stage"] = true,
+			["Night Stage"] = true,
+			["Day Stage"] = true
+		},
+		["Leave When Night Falls"] = true
+	},
+	["Auto Play"] = {
+		["Auto Upgrade"] = {
+			["Upgrade Order"] = {
+				["1"] = 3,
+				["3"] = 4,
+				["2"] = 5,
+				["5"] = 1,
+				["4"] = 2
+			},
+			["Upgrade Limit"] = {
+				["1"] = 1,
+				["6"] = 10,
+				["3"] = 2,
+				["2"] = 2
+			},
+			["Enable"] = true,
+			["Focus on Farm"] = true,
+			["Upgrade Method"] = "Customize upgrade order (Set below)"
+		},
+		["Replace Units That Die"] = true,
+		["Enable"] = true,
+		["Middle Hill Position"] = 5,
+		["Middle Map Position"] = {
+			["Portal|Sky Island"] = {
+				["Slot 4"] = 87,
+				["Slot 1"] = 87,
+				["Slot 2"] = 87,
+				["Slot 5"] = 87,
+				["Hill"] = 95,
+				["Ground"] = 95,
+				["Slot 3"] = 87
+			},
+			["Event|*"] = {
+				["Ground"] = 13,
+				["Hill"] = 13
+			},
+			["Dungeon Run|*"] = {
+				["Slot 4"] = 1,
+				["Hill"] = 20,
+				["Ground"] = 20
+			},
+			["Misty Village|Misty Village"] = {
+				["Ground"] = 7,
+				["Hill"] = 7
+			},
+			["Misty Village|*"] = {
+				["Ground"] = 12,
+				["Hill"] = 12
+			},
+			["Infinity Mansion|*"] = {
+				["Ground"] = 13,
+				["Hill"] = 13
+			},
+			["Dungeon Run|Shibuya District"] = {
+				["Slot 4"] = 90,
+				["Slot 1"] = 90,
+				["Slot 6"] = 90,
+				["Slot 2"] = 90,
+				["Hill"] = 90,
+				["Ground"] = 90,
+				["Slot 3"] = 90
+			},
+			["Event|*|Weather:Sandstorm"] = {
+				["Ground"] = 22,
+				["Hill"] = 22
+			},
+			["Heaven's Stadium|*"] = {
+				["Ground"] = 95,
+				["Hill"] = 95
+			},
+			["Event Tower|Misty Village"] = {
+				["Ground"] = 8,
+				["Hill"] = 8
+			},
+			["Dungeon Run|Fiend City"] = {
+				["Slot 4"] = 90,
+				["Slot 2"] = 90,
+				["Slot 1"] = 90,
+				["Slot 6"] = 90,
+				["Slot 3"] = 90
+			}
+		},
+		["Place Order"] = {
+			["1"] = 3,
+			["3"] = 5,
+			["2"] = 4,
+			["5"] = 1,
+			["4"] = 2
+		},
+		["Route Positions"] = {
+			["Dungeon Run||dungeon|kai_planet|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-112.712738, 109.643456, -95.7961578, 0.55129993, -3.21617435e-08, -0.834307134, 1.79735959e-08, 1, -2.66723124e-08, 0.834307134, -2.9105543e-10, 0.55129993",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|berserk|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-204.645874, -0.0745018125, -39.5107574, -0.993489027, 2.26706964e-09, 0.11392799, 1.06878879e-08, 1, 7.33027079e-08, -0.11392799, 7.40430863e-08, -0.993489027",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|7ds_map|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-89.3581085, 212.861084, -202.716202, -0.984328687, 1.21700401e-08, -0.176343456, 9.53226031e-09, 1, 1.58053091e-08, 0.176343456, 1.38766678e-08, -0.984328687",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|boros_ship|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-332.748749, 361.211945, 1400.58228, 0.40070504, 1.24888802e-08, -0.916207135, 1.76187278e-08, 1, 2.13366533e-08, 0.916207135, -2.46921079e-08, 0.40070504",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Event||summer2_event|eclipse|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-17.1251087, 65.4000015, 124.778755, -0.989607573, 5.69050251e-10, -0.143794388, -4.52062299e-09, 1, 3.50687728e-08, 0.143794388, 3.53543648e-08, -0.989607573",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|naruto|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-891.952637, 25.2806778, 313.443756, 0.814285338, 1.38250797e-08, 0.58046478, -5.53475132e-08, 1, 5.38251221e-08, -0.58046478, -7.59562866e-08, 0.814285338",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|entertainment_district|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-158.001938, 495.761292, -75.6148758, -0.751510501, 1.46998005e-08, 0.659721136, -4.08244496e-08, 1, -6.8786342e-08, -0.659721136, -7.86264067e-08, -0.751510501",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|overlord_tomb|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "282.209198, 1, -1.49330425, -0.962223887, -1.2190065e-08, 0.272259414, -3.77598326e-08, 1, -8.867773e-08, -0.272259414, -9.56082999e-08, -0.962223887",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Event||summer2_event|bsd|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "1974.77576, 497.52182, -1457.72559, 0.998823047, 4.39583508e-10, 0.0485032685, -3.76424891e-10, 1, -1.31128641e-09, -0.0485032685, 1.29148525e-09, 0.998823047",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|dressrosa|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "-39.7919846, 2.600003, -220.774155, 0.434391379, -3.53998324e-08, 0.900724232, 2.07832382e-08, 1, 2.9278409e-08, -0.900724232, 6.00167871e-09, 0.434391379",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Portal||sakamoto_portal_nagumo|assassin_park|Hard|sakamoto|0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "240.774338, 0.82055521, -18.8471565, -0.947574615, -5.57214663e-10, 0.31953454, 2.41085374e-10, 1, 2.45876719e-09, -0.31953454, 2.40690046e-09, -0.947574615",
+						["Mode"] = "All"
+					}
+				}
+			},
+			["Dungeon Run||dungeon|uchiha_hideout|Hard||0"] = {
+				["Slots"] = {
+					["1"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					},
+					["3"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					},
+					["2"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					},
+					["5"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					},
+					["4"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					},
+					["6"] = {
+						["All"] = "298.274719, 536.899963, -586.591675, -0.598476052, 1.83562801e-08, 0.801140726, 4.18261727e-08, 1, 8.33272207e-09, -0.801140726, 3.84955854e-08, -0.598476052",
+						["Mode"] = "All"
+					}
+				}
+			}
+		},
+		["Middle Slot Position"] = {
+			["1"] = 20,
+			["3"] = 20,
+			["2"] = 20,
+			["4"] = 4,
+			["6"] = 20
+		},
+		["Stage Rules"] = {
+			["Misty Village (Night Stage)"] = {
+				["Upgrade Order"] = {
+					["1"] = 6,
+					["3"] = 3,
+					["2"] = 4,
+					["5"] = 6,
+					["4"] = 5,
+					["6"] = 1
+				},
+				["Upgrade Limit"] = {
+					["5"] = 4,
+					["4"] = 1,
+					["3"] = 0,
+					["1"] = -1
+				}
+			},
+			["Portal"] = {
+				["Upgrade Order"] = {
+					["1"] = 2,
+					["3"] = 5,
+					["2"] = 3,
+					["5"] = 4,
+					["4"] = 6,
+					["6"] = 1
+				},
+				["Upgrade Limit"] = {
+					["1"] = 0,
+					["3"] = 0,
+					["2"] = 0,
+					["5"] = 0,
+					["4"] = 0
+				},
+				["Place Order"] = {
+					["1"] = 2,
+					["3"] = 4,
+					["2"] = 3,
+					["5"] = 6,
+					["4"] = 5,
+					["6"] = 1
+				},
+				["Place Limit"] = {
+					["1"] = 4
+				},
+				["Place Wave"] = {
+					["1"] = 0,
+					["4"] = 0,
+					["3"] = 0,
+					["2"] = 0
+				}
+			},
+			["Misty Village (Blood Moon Stage)"] = {
+				["Upgrade Order"] = {
+					["1"] = 6,
+					["3"] = 3,
+					["2"] = 4,
+					["5"] = 2,
+					["4"] = 5,
+					["6"] = 1
+				},
+				["Upgrade Limit"] = {
+					["1"] = -1,
+					["3"] = 0,
+					["5"] = 4,
+					["4"] = 1,
+					["6"] = 0
+				}
+			},
+			["Infinity Mansion"] = {
+				["Upgrade Limit"] = {
+					["5"] = 0,
+					["4"] = 7,
+					["3"] = 2,
+					["2"] = 5
+				}
+			},
+			["Event"] = {
+				["Upgrade Order"] = {
+					["3"] = 1,
+					["2"] = 2,
+					["5"] = 5,
+					["4"] = 6,
+					["6"] = 4
+				},
+				["Upgrade Limit"] = {
+					["1"] = 0,
+					["3"] = 0,
+					["2"] = 0,
+					["5"] = 0,
+					["4"] = 0
+				},
+				["Upgrade Method"] = "Customize upgrade order (Set below)"
+			},
+			["Daily Challenge"] = {
+				["Upgrade Limit"] = {
+					["1"] = -2,
+					["4"] = 7,
+					["3"] = 0,
+					["5"] = 0
+				}
+			},
+			["Misty Village (Day Stage)"] = {
+				["Upgrade Order"] = {
+					["1"] = 6,
+					["3"] = 3,
+					["2"] = 4,
+					["5"] = 2,
+					["4"] = 5,
+					["6"] = 1
+				},
+				["Upgrade Limit"] = {
+					["5"] = 4,
+					["4"] = 1,
+					["3"] = 0
+				}
+			},
+			["Event Tower"] = {
+				["Upgrade Order"] = {
+					["1"] = 6,
+					["3"] = 3,
+					["2"] = 4,
+					["5"] = 2,
+					["4"] = 5,
+					["6"] = 1
+				},
+				["Upgrade Limit"] = {
+					["1"] = 0,
+					["3"] = 0,
+					["2"] = 2,
+					["5"] = 4,
+					["4"] = 1
+				},
+				["Place Limit"] = {
+					["1"] = 4
+				}
+			},
+			["Dungeon Run"] = {
+				["Upgrade Order"] = {
+					["1"] = 3,
+					["3"] = 4,
+					["2"] = 5,
+					["5"] = 1,
+					["4"] = 2,
+					["6"] = 6
+				},
+				["Upgrade Method"] = "Customize upgrade order (Set below)",
+				["Place Order"] = {
+					["1"] = 2,
+					["3"] = 4,
+					["2"] = 3,
+					["5"] = 1,
+					["4"] = 5,
+					["6"] = 6
+				},
+				["Upgrade Limit"] = {
+					["1"] = 10,
+					["3"] = 2,
+					["2"] = 2,
+					["5"] = 0,
+					["4"] = 3,
+					["6"] = -2
+				},
+				["Place Limit"] = {
+					["6"] = 4
+				},
+				["Spare Yen Upgrade Limit"] = {
+					["4"] = 6,
+					["6"] = 2,
+					["2"] = 4
+				}
+			},
+			["Misty Village"] = {
+				["Upgrade Order"] = {
+					["3"] = 5,
+					["4"] = 4
+				},
+				["Upgrade Limit"] = {
+					["1"] = -2,
+					["3"] = 7,
+					["2"] = 2,
+					["5"] = 0,
+					["4"] = 5
+				}
+			},
+			["Heaven's Stadium"] = {
+				["Upgrade Order"] = {
+					["1"] = 5,
+					["3"] = 1,
+					["2"] = 4,
+					["5"] = 6,
+					["4"] = 2,
+					["6"] = 3
+				},
+				["Place Limit"] = {
+					["3"] = 3,
+					["5"] = 3
+				},
+				["Place Order"] = {
+					["1"] = 5,
+					["3"] = 2,
+					["2"] = 1,
+					["5"] = 6,
+					["4"] = 3,
+					["6"] = 4
+				},
+				["Place All First"] = true,
+				["Upgrade Limit"] = {
+					["1"] = 0,
+					["3"] = 0,
+					["2"] = 6,
+					["5"] = -2,
+					["6"] = 1
+				},
+				["Place and Upgrade"] = false
+			}
+		},
+		["Middle Ground Position"] = 21
+	},
+	["Secure"] = {
+		["Walk Around Amount"] = "Less"
+	},
+	["Routine"] = {
+		["Tasks"] = {
+			[1] = {
+				["Difficulty"] = "Normal",
+				["Act"] = "Act 1",
+				["Goal"] = "Wins",
+				["Amount"] = 10,
+				["Team"] = 0,
+				["Mode"] = "Story",
+				["Preset"] = "",
+				["World"] = "Planet Greenie"
+			}
+		},
+		["Skip After Losses"] = 0,
+		["When Done"] = "Back to My Joiners",
+		["Breaks"] = {
+			["Challenges"] = false,
+			["Daily Challenge"] = true,
+			["Blood Moon"] = false
+		}
+	},
+	["Misty Village Defenses"] = {
+		["Auto Place Defenses"] = true,
+		["Buy Rarity"] = {
+			["Mythic"] = true,
+			["Legendary"] = true,
+			["Secret"] = true
+		},
+		["Auto Buy Defenses"] = true,
+		["Repair Below"] = 10
+	},
+	["Claimer"] = {
+		["Auto Claim Infinity Mansion Rewards"] = true,
+		["Auto Claim Summer Map Board"] = true,
+		["Auto Claim Christmas Calendar"] = true,
+		["Auto Claim Tournament Rewards"] = true,
+		["Auto Claim Battlepass"] = true,
+		["Auto Accept Daily Mission"] = true,
+		["Auto Claim Clear Rewards"] = true,
+		["Auto Claim Level Milestone"] = true,
+		["Auto Accept Mission"] = true,
+		["Auto Claim Quest"] = true
+	},
+	["Gameplay"] = {
+		["Auto Leave"] = {
+			["Players Left Wave"] = 20,
+			["Disable Emergency Leave"] = true,
+			["Teammate Damage Wave"] = 21,
+			["Teammate Count"] = 2,
+			["Emergency Stage Type"] = {
+				["Player Level"] = {
+					["Artifact"] = false,
+					["Story"] = false,
+					["Portal"] = false,
+					["Legend"] = false,
+					["Infinity Mansion"] = false,
+					["Event"] = false,
+					["Infinite"] = false,
+					["Assassin Contract"] = false,
+					["Dungeon Run"] = false,
+					["Challenge"] = false
+				},
+				["Players Left"] = {
+					["Artifact"] = false,
+					["Story"] = false,
+					["Portal"] = false,
+					["Legend"] = false,
+					["Infinity Mansion"] = false,
+					["Infinite"] = false,
+					["Assassin Contract"] = false,
+					["Dungeon Run"] = false,
+					["Challenge"] = false
+				},
+				["Teammate Damage"] = {
+					["Artifact"] = false,
+					["Story"] = false,
+					["Portal"] = false,
+					["Legend"] = false,
+					["Infinity Mansion"] = false,
+					["Daily Challenge"] = false,
+					["Infinite"] = false,
+					["Assassin Contract"] = false,
+					["Dungeon Run"] = false,
+					["Raid"] = false,
+					["Challenge"] = false
+				}
+			},
+			["Player Level Count"] = 2,
+			["Players Left"] = 4,
+			["Player Level"] = 50
+		},
+		["Normal Auto Ability"] = true,
+		["Unit Mechanic"] = {
+			["Enlightened (Nirvana)"] = {
+				["Auto Scythe Form"] = true
+			},
+			["Snow Reaper (Final)"] = {
+				["Start Gauge"] = 75,
+				["Auto Gale of the Moon"] = true
+			},
+			["Commander"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Explosion Mage"] = {
+				["Auto Set Explosion Target"] = true,
+				["Target Mode"] = "Most Enemies"
+			},
+			["Trickster (Release)"] = {
+				["Auto Ability Rotation"] = true
+			},
+			["Elfy (Sylph)"] = {
+				["Auto Buff Rotation"] = true
+			},
+			["Shadow Sorcerer (Ritual)"] = {
+				["Auto Ritual"] = true,
+				["Auto Adaptation"] = true,
+				["Adaptation Priority"] = {
+					["Divine Wings (Hits Flying)"] = 1,
+					["Heavenly Force (Knockback)"] = 3
+				},
+				["Auto Switch Mode"] = true
+			},
+			["Windsong"] = {
+				["Auto Buff Rotation"] = true
+			}
+		},
+		["Smart Auto Ability"] = {
+			["Enabled"] = true,
+			["Sky God (Rumble)"] = {
+				["Active Ability"] = {
+					["Enabled"] = true
+				}
+			}
+		},
+		["Auto Vote Start"] = true,
+		["Auto Modifier"] = {
+			["Prioritize"] = {
+				["[Blizzard] Whiteout"] = 50,
+				["[Blizzard] Frostbite"] = 53,
+				["Enemy Health III"] = 10000,
+				["[Rainy] Mud"] = 37,
+				["Random Curses I"] = 71,
+				["[Flooded] Tsunami"] = 16,
+				["[Windy] Cyclone"] = 49,
+				["Attack III"] = 92,
+				["Enemy Speed II"] = 82,
+				["Range I"] = 97,
+				["Resistant Enemies II"] = 4,
+				["Active Cooldown III"] = 57,
+				["[Stormy] Thunderhead"] = 30,
+				["Cooldown II"] = 79,
+				["[Starfall] Doomsday"] = 27,
+				["Enemy Shield I"] = 89,
+				["[Starfall] Stardust"] = 25,
+				["[Stormy] Conductor"] = 31,
+				["[Stormy] Eye of the Storm"] = 33,
+				["[Flooded] Low Tide"] = 15,
+				["[Blizzard] Ice Breaker"] = 52,
+				["Active Cooldown I"] = 59,
+				["Random Curses II"] = 70,
+				["Enemy Shield II"] = 88,
+				["[Flooded] Tidal Surge"] = 13,
+				["[Magical] Mana Surge"] = 21,
+				["Enemy Regen III"] = 84,
+				["Boss Damage I"] = 63,
+				["[Inferno] Heatwave"] = 43,
+				["Double Attack"] = 99,
+				["[Sandstorm] Sandblast"] = 11,
+				["[Rainy] Washout"] = 38,
+				["[Stormy] Lightning Rod"] = 32,
+				["Enemy Shield III"] = 9999,
+				["Plated Enemies III"] = 2,
+				["[Starfall] Cosmic Rays"] = 24,
+				["Attack II"] = 91,
+				["[Windy] Crosswind"] = 45,
+				["Explosive Deaths I"] = 77,
+				["[Windy] Gale"] = 48,
+				["[Magical] Arcane Ward"] = 19,
+				["Enemy Regen II"] = 85,
+				["[Blizzard] Permafrost"] = 54,
+				["Enemy Health II"] = 1000,
+				["[Starfall] Wishing Star"] = 28,
+				["Random Curses III"] = 9996,
+				["Random Blessings III"] = 68,
+				["Yen II"] = 61,
+				["[Flooded] Rising Tide"] = 17,
+				["Resistant Enemies I"] = 72,
+				["[Magical] Dispel"] = 22,
+				["Spellproof Enemies III"] = 3,
+				["[Sandstorm] Haboob"] = 7,
+				["[Blizzard] Bonfire"] = 51,
+				["Attack I"] = 90,
+				["[Windy] Grounded"] = 47,
+				["Cooldown I"] = 78,
+				["Double Range"] = 75,
+				["Explosive Deaths III"] = 9997,
+				["New Path"] = 100,
+				["[Rainy] Rain Barrel"] = 35,
+				["[Flooded] Salvage"] = 14,
+				["[Sandstorm] Dust Devil"] = 8,
+				["Explosive Deaths II"] = 75,
+				["[Sandstorm] Sand Armor"] = 12,
+				["[Rainy] Torrent"] = 39,
+				["Yen III"] = 62,
+				["[Inferno] Scorch"] = 40,
+				["[Magical] Mana Shield"] = 23,
+				["Enemy Speed III"] = 9998,
+				["Enemy Speed I"] = 83,
+				["[Magical] Leyline"] = 20,
+				["Active Cooldown II"] = 58,
+				["Random Blessings I"] = 66,
+				["Random Blessings II"] = 67,
+				["[Inferno] Cinders"] = 41,
+				["[Stormy] Squall"] = 34,
+				["Enemy Regen I"] = 86,
+				["Boss Damage III"] = 65,
+				["[Sandstorm] Buried Treasure"] = 96,
+				["Spellproof Enemies II"] = 6,
+				["Yen I"] = 60,
+				["[Starfall] Starforged"] = 26,
+				["Boss Damage II"] = 64,
+				["[Inferno] Phoenix"] = 44,
+				["[Stormy] Supercell"] = 29,
+				["[Inferno] Firebreak"] = 42,
+				["Plated Enemies I"] = 73,
+				["Double Attack, Half Range"] = 75,
+				["Spellproof Enemies I"] = 74,
+				["[Blizzard] Hailstorm"] = 55,
+				["[Magical] Arcane Storm"] = 18,
+				["Range III"] = 9,
+				["Plated Enemies II"] = 5,
+				["[Sandstorm] Clear Skies"] = 10,
+				["Range II"] = 98,
+				["[Rainy] Flash Flood"] = 36,
+				["Cooldown III"] = 80,
+				["Double Attack, Double Cooldown"] = 75,
+				["[Windy] Kite Strings"] = 46,
+				["Enemy Health I"] = 93,
+				["Resistant Enemies III"] = 1
+			},
+			["Prefer Star Remnant Cards"] = true,
+			["Enable"] = true
+		}
+	},
+	["Daily Challenge Joiner"] = {
+		["Matchmaking"] = true,
+		["Auto Join"] = true
+	}
+}
