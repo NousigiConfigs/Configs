@@ -11,7 +11,7 @@ getgenv().Config = {
 	},
 	["Summoner"] = {
 		["Special Unit"] = {
-			["Idol"] = true
+			["Idol"] = false
 		},
 		["Delete Rarity"] = {
 			["Legendary Skin"] = true,
