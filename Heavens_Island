@@ -1,7 +1,7 @@
 getgenv().Config = {
 	["Inventory"] = {
-		["Delete Up to Tier"] = 7,
-		["Auto Delete Portals"] = true,
+		["Delete Up to Tier"] = 0,
+		["Auto Delete Portals"] = false,
 		["Keep Best Charms"] = 1,
 		["Auto Sell Charms"] = true
 	},
